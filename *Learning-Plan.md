@@ -16,6 +16,12 @@ Assorted resources; path based on Rachel Andrew's [How to Learn CSS](https://www
 * [Learn to Code Advanced HTML & CSS](https://learn.shayhowe.com/advanced-html-css/)
 * [HTML & CSS is Hard](https://www.internetingishard.com/html-and-css/)
 
+#### Challenges & Games
+* CSS Art ([Dec](https://codepen.io/mjbalbontin/pen/KKgVjbP))
+* [CSS Diner](https://flukeout.github.io/) (selectors)
+* [Flexbox Froggy](https://flexboxfroggy.com/)
+* [Grid Garden](https://cssgridgarden.com/)
+
 ### I. Language Fundamentals
 
 1. #### [Selectors](https://github.com/mjbalbontin/css3-2021/wiki/1.-Fundamentals:-Selectors)
