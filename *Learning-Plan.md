@@ -19,6 +19,7 @@ Assorted resources; path based on Rachel Andrew's [How to Learn CSS](https://www
 #### Challenges & Games
 * CSS Art ([Dec](https://codepen.io/mjbalbontin/pen/KKgVjbP))
 * [CSS Diner](https://flukeout.github.io/) (selectors)
+* [Flexbox Defense](http://www.flexboxdefense.com/)
 * [Flexbox Froggy](https://flexboxfroggy.com/)
 * [Grid Garden](https://cssgridgarden.com/)
 
