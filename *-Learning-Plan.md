@@ -2,7 +2,7 @@
 Based on Rachel Andrew's [How to Learn CSS](https://www.smashingmagazine.com/2019/01/how-to-learn-css/) from January 2019
 
 ### Introduction
--[ ] 
+-[] 
 
 ### I. Language Fundamentals
 
