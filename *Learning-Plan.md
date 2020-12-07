@@ -19,20 +19,19 @@ Based on Rachel Andrew's [How to Learn CSS](https://www.smashingmagazine.com/201
 
 ### I. Language Fundamentals
 
-1. #### Selectors
-1. #### Inheritance and the Cascade
-1. #### The Box Model
-1. #### Normal Flow
-1. #### Formatting Contexts
-1. #### Being In our Out of Flow
+1. #### [Selectors](https://github.com/mjbalbontin/css3-2021/wiki/1.-Fundamentals:-Selectors)
+1. #### [Inheritance and the Cascade](https://github.com/mjbalbontin/css3-2021/wiki/2.-Fundamentals:-Inheritance-and-the-Cascade)
+1. #### [The Box Model](https://github.com/mjbalbontin/css3-2021/wiki/3.-Fundamentals:-The-Box-Model)
+1. #### [Normal Flow](https://github.com/mjbalbontin/css3-2021/wiki/4.-Fundamentals:-Normal-Flow)
+1. #### [Formatting Contexts](https://github.com/mjbalbontin/css3-2021/wiki/5.-Fundamentals:-Formatting-Contexts)
+1. #### [Being In our Out of Flow](https://github.com/mjbalbontin/css3-2021/wiki/6.-Fundamentals:-Being-In-or-Out-of-Flow)
 
-### II. Layout
+### II. [Layout](https://github.com/mjbalbontin/css3-2021/wiki/7.-Layout)
 
-1. #### Alignment
-1. #### Sizing
+1. #### [Alignment](https://github.com/mjbalbontin/css3-2021/wiki/8.-Layout:-Alignment)
+1. #### [Sizing](https://github.com/mjbalbontin/css3-2021/wiki/9.-Layout:-Sizing)
 
-### III. Responsive Design
-### IV. Fonts and Typography
-### V. Transforms and Animation
-
+### III. [Responsive Design](https://github.com/mjbalbontin/css3-2021/wiki/10.-Responsive-Design)
+### IV. [Fonts and Typography](https://github.com/mjbalbontin/css3-2021/wiki/11.-Fonts-and-Typography)
+### V. [Transforms and Animation](https://github.com/mjbalbontin/css3-2021/wiki/12.-Transforms-and-Animation)
 
