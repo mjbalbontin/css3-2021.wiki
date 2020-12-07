@@ -1,0 +1,7 @@
+### 2. Inheritance and the Cascade
+
+> The cascade defines which rule wins when a number of rules could apply to one element. If you have ever been in a situation where you can’t understand why some CSS doesn’t seem to be applying, it’s likely the cascade is tripping you up. The cascade is closely linked to inheritance, which defines which properties are inherited by the child elements of the element they are applied to. It is also linked to specificity; different selectors have different specificity which controls which wins when there are several selectors which could apply to one element.
+
+> Note: To get an understanding of all of these things, I would suggest reading [The Cascade and Inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Cascade_and_inheritance), in the MDN Introduction to CSS.
+
+> If you are struggling with getting some CSS to apply to an element then your browser DevTools are the best place to start, take a look at the example below in which I have an `h1` element targeted by the element selector `h1` and making the heading orange. I am also using a class, which sets the `h1` to rebeccapurple. The class is more specific and so the `h1` is purple. In DevTools, you can see that the element selector is crossed out as it does not apply. Once you can see that the browser is getting your CSS (but something else has overruled it), then you can start to work out why.
